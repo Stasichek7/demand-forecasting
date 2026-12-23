@@ -1,0 +1,81 @@
+{
+  "start": "2012-07-03",
+  "days": 182,
+  "coverage": 0.8,
+  "models": {
+    "same hour last week": {
+      "mae": 66.20260989010988,
+      "wape": 0.2628503749058077,
+      "mase": 1.3850305974935055,
+      "bias": 7.334020146520147,
+      "raw_coverage": 0.7067307692307693,
+      "raw_width": 149.94146062271062,
+      "raw_interval_score": 381.3725503663004,
+      "calibrated_coverage": 0.7983058608058609,
+      "calibrated_width": 187.2679397434096,
+      "calibrated_interval_score": 369.9297365813219
+    },
+    "LightGBM, raw demand": {
+      "mae": 48.11239219426445,
+      "wape": 0.19102510228629108,
+      "mase": 1.0065635692954606,
+      "bias": 3.841525813468207,
+      "raw_coverage": 0.6973443223443223,
+      "raw_width": 125.12341115326227,
+      "raw_interval_score": 254.18417413424422,
+      "calibrated_coverage": 0.8001373626373627,
+      "calibrated_width": 145.9800306709175,
+      "calibrated_interval_score": 251.7019081644923
+    },
+    "LightGBM, relative demand": {
+      "mae": 44.81907398856717,
+      "wape": 0.17794933493378715,
+      "mase": 0.9376637707868435,
+      "bias": 2.627455909673992,
+      "raw_coverage": 0.7564102564102564,
+      "raw_width": 136.68436963711255,
+      "raw_interval_score": 233.5114759181412,
+      "calibrated_coverage": 0.798992673992674,
+      "calibrated_width": 144.4530433738493,
+      "calibrated_interval_score": 233.51858354746963
+    },
+    "LightGBM, relative, perfect weather": {
+      "mae": 38.6731172132215,
+      "wape": 0.15354747154447332,
+      "mase": 0.809083671016518,
+      "bias": 0.9248435169333746,
+      "raw_coverage": 0.733058608058608,
+      "raw_width": 109.56751296629949,
+      "raw_interval_score": 191.09192019953846,
+      "calibrated_coverage": 0.8008241758241759,
+      "calibrated_width": 121.3730252909841,
+      "calibrated_interval_score": 190.0873183488051
+    }
+  },
+  "monthly_coverage": {
+    "2012-07": {
+      "raw": 0.6939655172413793,
+      "calibrated": 0.7916666666666666
+    },
+    "2012-08": {
+      "raw": 0.8494623655913979,
+      "calibrated": 0.831989247311828
+    },
+    "2012-09": {
+      "raw": 0.7861111111111111,
+      "calibrated": 0.7861111111111111
+    },
+    "2012-10": {
+      "raw": 0.728494623655914,
+      "calibrated": 0.7634408602150538
+    },
+    "2012-11": {
+      "raw": 0.7041666666666667,
+      "calibrated": 0.8083333333333333
+    },
+    "2012-12": {
+      "raw": 0.771505376344086,
+      "calibrated": 0.8118279569892473
+    }
+  }
+}
